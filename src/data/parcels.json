@@ -1,0 +1,6 @@
+[
+    { "lotId": "1200", "status": "available",   "areaM2": 330, "priceBrl": 350000 },
+    { "lotId": "1201", "status": "unavailable" },
+    { "lotId": "1202", "status": "available",   "areaM2": 290, "priceBrl": 320000 }
+  ]
+  
